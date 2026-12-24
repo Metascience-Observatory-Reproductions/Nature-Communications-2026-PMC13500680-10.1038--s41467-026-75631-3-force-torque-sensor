@@ -1,0 +1,2 @@
+panel,plotted vertices,vertices equal to the file value within 1 ms (+-0.0002 N),of which only one of the three rows matches,largest |difference| (N),median offset of the matched row from the tick time (ms),sheet rows plotted,of which reproduced by replay.py
+"Fig. 5c force panel, Fx",5068,5068,4391,0.000122,0.62,4998,801
