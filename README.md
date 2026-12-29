@@ -372,6 +372,7 @@ cover the rest of the reproduction.
 | `compare.csv` | sheet, cell, identifiers, published, generated (unrounded), diff |
 | `checks.py` | observations 1–11 |
 | `make_overlays.py` | Fig. 5c path extraction, `figure_comparison.csv`, `overlays/figure_5c_replot.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `blocks_by_seed.py` | prints the "Blocks by seed" table |
 | `transcribe.py` | writes the CSV transcriptions from the Source Data workbook |
 | `fig5c_source_data.csv`, `figS25_S26_error.csv` | the two sheets with reproduced cells |
@@ -385,7 +386,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
